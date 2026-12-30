@@ -1,0 +1,26 @@
+[
+  {
+    "id": "a1",
+    "kind": "login_failed",
+    "actor": "demo",
+    "source": "192.0.2.10"
+  },
+  {
+    "id": "a2",
+    "kind": "login_failed",
+    "actor": "demo",
+    "source": "192.0.2.10"
+  },
+  {
+    "id": "a3",
+    "kind": "login_failed",
+    "actor": "demo",
+    "source": "192.0.2.10"
+  },
+  {
+    "id": "a4",
+    "kind": "outbound_anomaly",
+    "actor": "demo",
+    "source": "192.0.2.10"
+  }
+]
